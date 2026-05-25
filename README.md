@@ -1,0 +1,1 @@
+Minishell is a simplified Unix shell inspired by Bash. It supports command execution, environment variable expansion, built-in commands (cd, echo, pwd, export, unset, env, exit), pipes, input/output redirections, heredocs, quote handling, and signal management. The project reproduces core shell behaviors by parsing user input and executing commands through Unix system calls.
